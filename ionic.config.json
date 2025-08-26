@@ -1,0 +1,7 @@
+{
+  "name": "webRallyNav",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
