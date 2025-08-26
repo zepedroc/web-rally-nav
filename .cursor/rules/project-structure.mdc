@@ -1,0 +1,34 @@
+---
+alwaysApply: true
+---
+### Project structure and key entry points
+
+- **App entry**: The app boots from [`index.html`](mdc:index.html) which loads
+  [`src/main.tsx`](mdc:src/main.tsx). The root component is
+  [`src/App.tsx`](mdc:src/App.tsx).
+
+- **UI organization**:
+  - Pages live in [`src/pages/`](mdc:src/pages) (e.g., [`Tab1.tsx`](mdc:src/pages/Tab1.tsx)).
+  - Reusable pieces are in [`src/components/`](mdc:src/components).
+  - Theme variables are in [`src/theme/variables.css`](mdc:src/theme/variables.css).
+
+- **Tooling**:
+  - Vite config: [`vite.config.ts`](mdc:vite.config.ts)
+  - TypeScript config: [`tsconfig.json`](mdc:tsconfig.json)
+  - ESLint config: [`eslint.config.js`](mdc:eslint.config.js)
+  - Ionic/Capacitor: [`ionic.config.json`](mdc:ionic.config.json), [`capacitor.config.ts`](mdc:capacitor.config.ts)
+
+- **Testing**:
+  - Cypress configuration: [`cypress.config.ts`](mdc:cypress.config.ts)
+  - E2E tests: [`cypress/e2e/`](mdc:cypress/e2e)
+
+- **Public assets & PWA**:
+  - Public assets: [`public/`](mdc:public)
+  - Manifest: [`public/manifest.json`](mdc:public/manifest.json)
+
+### Conventions
+
+- Prefer adding new screens under `src/pages/` and reusable UI under `src/components/`.
+- Keep Ionic routing and tab navigation defined within `App.tsx` and respective page files.
+- When adding configurations, colocate them with existing config files at the repo root.
+

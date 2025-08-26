@@ -1,0 +1,21 @@
+---
+description: Guidance for Ionic React components and routing
+globs: *.ts,*.tsx
+---
+### Ionic React conventions
+
+- **Components**:
+  - Use Ionic primitives (`IonPage`, `IonHeader`, `IonContent`, `IonToolbar`, `IonTabs`, etc.) within pages.
+  - Wrap each page with `IonPage` to ensure proper styling and lifecycle.
+
+- **Routing**:
+  - Keep router config in `App.tsx` with `IonReactRouter` and tab structure.
+  - Place page components in `src/pages/` and import them into the router.
+
+- **Styling**:
+  - Use CSS variables in `src/theme/variables.css` for theme adjustments.
+  - Prefer Ionic utility classes and CSS variables over inline styles.
+
+- **Platform**:
+  - Capacitor configuration lives in `capacitor.config.ts`. For native plugins, add entries there and sync.
+

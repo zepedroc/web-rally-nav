@@ -1,0 +1,27 @@
+---
+globs: *.ts,*.tsx
+---
+### TypeScript and React guidelines
+
+- **Types**:
+  - Exported functions/components must have explicit types for props and return values.
+  - Avoid `any`; prefer precise interfaces/types.
+  - Derive types from data where possible (e.g., `as const`, `keyof typeof`).
+
+- **Components**:
+  - Use function components with hooks.
+  - Prefer controlled components for inputs.
+  - Keep components focused; extract reusable parts into `src/components/`.
+
+- **Control flow & errors**:
+  - Use early returns; handle edge cases first.
+  - Avoid catching errors without meaningful handling.
+
+- **Formatting**:
+  - Match existing formatting; avoid unrelated reformatting.
+  - Favor multi-line expressions over dense one-liners.
+
+- **Naming**:
+  - Use descriptive names (no 1–2 letter identifiers).
+  - Functions = verbs; variables = nouns.
+
