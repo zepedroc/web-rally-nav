@@ -17,5 +17,10 @@
     "jsx": "react-jsx"
   },
   "include": ["src"],
+  "exclude": [
+    "src/**/*.test.*",
+    "src/**/__tests__/**",
+    "cypress/**"
+  ],
   "references": [{ "path": "./tsconfig.node.json" }]
 }
